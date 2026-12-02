@@ -1,0 +1,6 @@
+{
+  "name": "GTA 6 REAL LIFE",
+  "description": "Ultra-realistic 3D open-world Vice City action game with dynamic weather, day-night cycle, vehicles, police chases, and missions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
